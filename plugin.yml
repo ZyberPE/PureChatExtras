@@ -1,0 +1,28 @@
+name: PureChatExtras
+main: PureChatExtras\Main
+version: 1.0.0
+api: 5.0.0
+author: ZyberPE
+description: Adds extended prefix and suffix commands for PureChat.
+depend:
+  - PureChat
+
+commands:
+  setprefix:
+    description: Set a player's prefix
+    usage: "/setprefix <player> <prefix>"
+    permission: purechatextras.setprefix
+
+  setsuffix:
+    description: Set a player's suffix
+    usage: "/setsuffix <player> <suffix>"
+    permission: purechatextras.setsuffix
+
+permissions:
+  purechatextras.setprefix:
+    description: Allows player to set prefixes
+    default: op
+
+  purechatextras.setsuffix:
+    description: Allows player to set suffixes
+    default: op
